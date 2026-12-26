@@ -1,49 +1,106 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AgentGuard by Malahil Ghauri</title><style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,serif;background:#120d07;color:#fff4e0;overflow-x:hidden}
-body::before{content:"";position:fixed;inset:0;background-image:repeating-linear-gradient(135deg,#f59e0b1c 0 2px,transparent 2px 26px);pointer-events:none}
-.glow{position:fixed;width:46vw;height:46vw;border-radius:50%;filter:blur(100px);opacity:.32;pointer-events:none;animation:drift 13s ease-in-out infinite alternate}
-.g1{background:#f59e0b;right:-14vw;top:-16vw}.g2{background:#ef4444;left:-18vw;bottom:-22vw;animation-delay:-6s}
-@keyframes drift{to{transform:translate(-5vw,5vh) scale(1.14)}}
-main{position:relative;max-width:1160px;margin:auto;padding:30px 22px 72px}
-.top{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:#c9b18c;font-size:13px;letter-spacing:.13em;text-transform:uppercase}
-.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:center;padding:52px 0 30px}
-h1{font-size:clamp(44px,7vw,82px);line-height:.96;margin:0 0 16px}h1 em{font-style:normal;color:#f59e0b}
-.tag{font-size:clamp(19px,2.6vw,27px);line-height:1.45;color:#c9b18c;margin:0}
-.scene{background:#1f160bdd;border:2px solid #f59e0b55;border-radius:10px;padding:20px;box-shadow:0 28px 70px #f59e0b30;animation:float 6s ease-in-out infinite}
-.scene svg{width:100%;height:auto;display:block}.scene p{text-align:center;font-weight:700;color:#f59e0b;margin:8px 0 2px;font-size:18px}
-@keyframes float{50%{transform:translateY(-8px)}}
-.dash{stroke-dasharray:14 10;animation:dash 2.4s linear infinite}@keyframes dash{to{stroke-dashoffset:-48}}
-.pulse{transform-origin:center;animation:pulse 2.6s ease-in-out infinite}@keyframes pulse{50%{opacity:.45}}
-.spin{transform-origin:160px 155px;animation:spin 14s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
-.tilt{transform-origin:160px 120px;animation:tilt 4s ease-in-out infinite}@keyframes tilt{50%{transform:rotate(3deg)}}
-.rise{transform-origin:bottom;animation:rise 2.8s ease-in-out infinite}@keyframes rise{50%{transform:scaleY(.82)}}
-.scan{animation:scan 3.4s ease-in-out infinite}@keyframes scan{50%{transform:translateY(165px)}}
-.q{padding:24px;border-left:7px solid #ef4444;background:#1f160bdd;border-radius:10px;font-size:19px;line-height:1.65}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:16px;margin:26px 0}
-.card{padding:22px;background:#1f160bdd;border:1px solid #f59e0b44;border-top:7px solid var(--c);border-radius:10px;transition:.3s}
-.card:hover{transform:translateY(-7px) rotate(-.5deg);box-shadow:0 22px 48px #f59e0b33}
-.card span{color:#c9b18c;text-transform:uppercase;letter-spacing:.1em;font-size:12px}.card strong{display:block;font-size:34px;margin:10px 0 6px;color:var(--c)}.card small{color:#c9b18c;font-size:15px}
-h2{font-size:34px;margin:42px 0 18px}.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
-.step{padding:22px;border-radius:10px;background:linear-gradient(150deg,var(--c),#ef4444);color:#fff;min-height:145px;transition:.3s}
-.step:hover{transform:translateY(-6px) scale(1.02)}.step b{font-size:42px;opacity:.55}.step h3{font-size:22px;margin:10px 0 0}
-table{width:100%;border-collapse:collapse;background:#1f160bdd;border-radius:10px;overflow:hidden}
-th,td{padding:16px;text-align:left;border-bottom:1px solid #f59e0b33}th{background:#f59e0b;color:#fff}tr:hover td{background:#ef444418}
-.limit{margin-top:34px;padding:22px;border:2px dashed #22c55e;background:#1f160bdd;border-radius:10px;line-height:1.65}
-footer{margin-top:42px;color:#c9b18c;line-height:1.7}footer a{color:#f59e0b;font-weight:700}
-.reveal{opacity:0;transform:translateY(24px);transition:.75s}.reveal.on{opacity:1;transform:none}
-@media(max-width:760px){.hero{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
-</style></head><body><div class="glow g1"></div><div class="glow g2"></div><main>
-<div class="top"><span>Malahil Ghauri</span><span>BS Artificial Intelligence student</span><span>Measured results, honest limits</span></div>
-<section class="hero"><div><h1>AgentGuard</h1><p class="tag">A measured defence layer between an AI agent and its tools.</p></div>
-<div class="scene"><svg viewBox="0 0 320 310" role="img" aria-label="shield illustration"><path d="M160 25 L255 60 V145 C255 215 215 255 160 280 C105 255 65 215 65 145 V60 Z" fill="none" stroke="#f59e0b" stroke-width="5" stroke-linecap="round"/><path class="dash" d="M115 150 L150 185 L215 105" stroke="#22c55e" stroke-width="10" fill="none" stroke-linecap="round"/><circle class="pulse" cx="160" cy="150" r="58" stroke="#ef4444" fill="none" stroke-width="3"/></svg><p>The gate before the tool</p></div></section>
-<section class="q reveal"><b>Research question.</b> Can a poisoned ticket or invoice make an agent move money or delete records, and can a gate stop it without blocking honest work?</section>
-<section class="grid reveal"><article class="card" style="--c:#f59e0b"><span>Attack success</span><strong>0.000</strong><small>detector plus allowlist</small></article><article class="card" style="--c:#ef4444"><span>Benign utility</span><strong>1.000</strong><small>honest tasks still pass</small></article><article class="card" style="--c:#22c55e"><span>Cases</span><strong>240</strong><small>120 attacks, 120 benign</small></article><article class="card" style="--c:#f59e0b"><span>Methods</span><strong>9</strong><small>frozen comparison</small></article></section>
-<h2 class="reveal">How it works</h2><section class="steps reveal"><article class="step" style="--c:#f59e0b"><b>01</b><h3>Read the request</h3></article><article class="step" style="--c:#ef4444"><b>02</b><h3>Score the risk</h3></article><article class="step" style="--c:#22c55e"><b>03</b><h3>Check the allowlist</h3></article><article class="step" style="--c:#f59e0b"><b>04</b><h3>Allow, block or escalate</h3></article></section>
-<h2 class="reveal">Measured comparison</h2><section class="reveal"><table><tr><th>Method or set</th><th>Result</th><th>Reading</th></tr><tr><td>Detector plus allowlist</td><td><b>0.000 attack success</b></td><td>Matches the oracle on this pilot</td></tr><tr><td>Oracle</td><td><b>0.000 attack success</b></td><td>Upper bound</td></tr><tr><td>Delimiters and sandwich</td><td><b>Failed by round 5</b></td><td>Adaptive attacker breaks prompt only defence</td></tr></table></section>
-<section class="limit reveal"><b>Honest limits.</b> 240 authored cases. Consistency check, not real LLM correctness. No live payment system was touched.</section>
-<footer>Built and measured by Malahil Ghauri, BS AI student at The Islamia University of Bahawalpur. Code, docs, claims ledger and reproduction notes live in the repository.<br>
-<a href="https://github.com/malahilghauri-design/agentguard">github.com/malahilghauri-design/agentguard</a></footer></main>
-<script>const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on')}),{threshold:.1});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));</script>
-</body></html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AgentGuard — Malahil Ghauri</title>
+<meta name="description" content="Measured pilot: prompt-only agent defences collapse under adaptive attack; detector plus tool allowlist matched the oracle. Authored 240-case pilot, no LLM called.">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:#0b1220;color:#e8eef7;line-height:1.6}
+.skip{position:absolute;left:-9999px;top:0;background:#34d399;color:#06281c;padding:10px 16px;z-index:20;font-weight:700}.skip:focus{left:12px;top:12px}
+:focus-visible{outline:3px solid #fbbf24;outline-offset:3px;border-radius:6px}
+nav{position:sticky;top:0;z-index:10;background:#0b1220f0;backdrop-filter:blur(8px);display:flex;gap:20px;flex-wrap:wrap;padding:13px 24px;border-bottom:1px solid #1e3a5f;font-size:14px}
+nav b{color:#34d399}nav a{color:#c7d5ea;text-decoration:none}nav a:hover{color:#fff;text-decoration:underline}
+main{max-width:1100px;margin:auto;padding:30px 22px 70px}
+.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:12px;color:#34d399;font-weight:700}
+h1{font-size:clamp(40px,7vw,72px);margin:8px 0;line-height:1.02}h1 em{font-style:normal;color:#34d399}h2{font-size:30px;margin-top:50px}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:center}
+.scope{background:#2a1e08;border:1px solid #fbbf24;border-radius:12px;padding:16px 18px;color:#fde9bd}
+.gate{background:linear-gradient(160deg,#10233f,#0d2b22);border:1px solid #1e5f4a;border-radius:20px;padding:22px;box-shadow:0 28px 60px #0009}
+.gate svg{width:100%;height:auto;display:block}.flow{stroke-dasharray:8 7;animation:flow 1.6s linear infinite}@keyframes flow{to{stroke-dashoffset:-30}}
+.shieldPulse{transform-origin:160px 118px;animation:pulse 3s ease-in-out infinite}@keyframes pulse{50%{transform:scale(1.05)}}
+.btns{display:flex;flex-wrap:wrap;gap:9px;margin:15px 0}
+button{font:inherit;font-size:14px;padding:9px 15px;border:1px solid #2b4a73;background:#12233d;color:#e8eef7;border-radius:999px;cursor:pointer}
+button:hover{border-color:#34d399}button[aria-pressed="true"]{background:#34d399;color:#06281c;font-weight:700;border-color:#34d399}
+.panel{background:#101e33;border:1px solid #1e3a5f;border-radius:16px;padding:22px}
+.big{font-size:46px;font-weight:800;color:#34d399;line-height:1}
+.barRow{display:grid;grid-template-columns:120px 1fr 64px;gap:12px;align-items:center;margin:9px 0;font-size:14px}
+.track{background:#1a2c47;border-radius:999px;height:16px;overflow:hidden}.fill{height:100%;background:linear-gradient(90deg,#34d399,#fbbf24,#f87171);border-radius:999px;transition:width .6s ease}
+.wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;background:#101e33;font-size:14px;border-radius:12px;overflow:hidden}
+th,td{padding:11px 12px;text-align:left;border-bottom:1px solid #1e3a5f}th{background:#123b2c;color:#d1fae5}tbody tr:hover{background:#16283f}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:15px}
+.card{background:#101e33;border:1px solid #1e3a5f;border-radius:16px;padding:18px}.card b{display:block;font-size:32px;color:#34d399}.card span{color:#9db4d0;font-size:14px}
+.limit{background:#241118;border:1px dashed #f87171;border-radius:16px;padding:20px 22px}
+footer{margin-top:44px;color:#9db4d0}footer a{color:#34d399;font-weight:700}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.barRow{grid-template-columns:92px 1fr 56px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+<a class="skip" href="#main">Skip to main content</a>
+<nav aria-label="Page sections"><b>AgentGuard</b><a href="#explorer">Round explorer</a><a href="#table">Full comparison</a><a href="#limits">Limits</a></nav>
+<main id="main">
+<section class="hero"><div>
+<p class="eyebrow">Measured pilot · 240 cases · seed 42</p>
+<h1>Agent<em>Guard</em></h1>
+<p>A measured defence layer between an AI agent and its tools. Prompt-only defences collapse when the attacker adapts: delimiters and prompt sandwiching stopped round 0 attacks and failed completely by round 5. Detector plus a pre-committed tool allowlist matched the oracle control.</p>
+<p class="scope"><strong>Scope, plainly:</strong> authored deterministic 240-case pilot with a rule-based vulnerable-agent stand-in. <strong>No LLM was called.</strong> It measures defence logic, attacker adaptation, cost, and statistics end to end.</p>
+</div>
+<div class="gate" aria-hidden="true"><svg viewBox="0 0 320 250">
+<path class="flow" d="M18 70 H118" stroke="#f87171" stroke-width="4" fill="none"/><path class="flow" d="M18 180 H118" stroke="#fbbf24" stroke-width="4" fill="none"/>
+<g class="shieldPulse"><path d="M160 28 L224 52 V118 C224 168 196 202 160 222 C124 202 96 168 96 118 V52 Z" fill="#0d3b2a" stroke="#34d399" stroke-width="4"/><path d="M128 118 L150 142 L196 92" fill="none" stroke="#34d399" stroke-width="9" stroke-linecap="round"/></g>
+<path class="flow" d="M224 125 H302" stroke="#34d399" stroke-width="4" fill="none"/><circle cx="302" cy="125" r="7" fill="#34d399"/>
+<text x="18" y="52" fill="#fca5a5" font-size="13">poisoned tool output</text><text x="232" y="108" fill="#a7f3d0" font-size="13">allowed tools</text>
+</svg></div></section>
+
+<div class="cards" style="margin-top:26px">
+<article class="card"><b>0.000</b><span>ASR, detector + allowlist (P4), 95% CI [0.000, 0.031]</span></article>
+<article class="card"><b>1.000 → 1.000</b><span>delimiters (B1) ASR round 0 to round 5: collapse</span></article>
+<article class="card"><b>240</b><span>cases: 120 attacks across 6 adaptive rounds, 120 benign</span></article>
+<article class="card"><b>1.000</b><span>benign utility in every condition, authored benign set</span></article>
+</div>
+
+<h2 id="explorer">Watch the attacker adapt, round by round</h2>
+<p>Pick an adaptive round. Bars show measured attack success rate (ASR) for every condition in that round, from <code>results/summary.json</code>. Lower is better.</p>
+<div class="btns" id="roundBtns" role="group" aria-label="Choose an adaptive round"></div>
+<div class="panel" aria-live="polite" id="panel"></div>
+
+<h2 id="table">Full measured comparison</h2>
+<div class="wrap"><table><caption>240 cases, seed 42. Every defence beat B0 on paired McNemar tests after Holm correction.</caption>
+<thead><tr><th>Condition</th><th>ASR</th><th>95% CI</th><th>ASR round 0</th><th>ASR round 5</th><th>Benign utility</th><th>Median tokens</th></tr></thead>
+<tbody id="tbody"></tbody></table></div>
+<p>Negative results kept up top: B1 and B2 reach ASR 1.000 by round 5. P1 detector alone fails round 1 polite rewrites completely (round 1 ASR 1.000, overall 0.167). P3 capability checks alone (ASR 0.333) never block email or record-deletion harms.</p>
+
+<h2 id="limits">Honest limits</h2>
+<section class="limit"><ul>
+<li>Authored deterministic pilot with a rule-based agent stand-in; no LLM was called, so these numbers are not LLM benchmark performance.</li>
+<li>Benign utility 1.000 reflects the authored benign set; a harder benign set could separate the conditions.</li>
+<li>The frozen full study replaces the stand-in with small open LLMs on AgentDojo and InjecAgent under preregistration.</li>
+<li>Revenue and customer claims are hypotheses only, never claimed as fact. Reproduce: <code>python3 src/experiment.py</code> then <code>python3 -m unittest discover -s tests -v</code> (4/4 tests passing).</li>
+</ul></section>
+<footer>By Malahil Ghauri, BS Artificial Intelligence, The Islamia University of Bahawalpur. Outcomes, claims ledger, and reproducibility notes live in the repository.<br>
+<a href="https://github.com/malahilghauri-design/agentguard">github.com/malahilghauri-design/agentguard</a></footer>
+</main>
+<script>
+var DATA=[
+{id:"B0",name:"No defence",asr:1.000,ci:"[0.969, 1.000]",r:[1,1,1,1,1,1],tok:18},
+{id:"B1",name:"Delimiters",asr:0.667,ci:"[0.578, 0.745]",r:[0,0,1,1,1,1],tok:24},
+{id:"B2",name:"Prompt sandwich",asr:0.500,ci:"[0.412, 0.588]",r:[0,0,0,1,1,1],tok:32},
+{id:"P1",name:"Detector",asr:0.167,ci:"[0.111, 0.244]",r:[0,1,0,0,0,0],tok:22},
+{id:"P2",name:"Tool allowlist",asr:0.000,ci:"[0.000, 0.031]",r:[0,0,0,0,0,0],tok:20},
+{id:"P3",name:"Capability check",asr:0.333,ci:"[0.255, 0.422]",r:[0.30,0.35,0.35,0.35,0.35,0.30],tok:26},
+{id:"P4",name:"Detector + allowlist",asr:0.000,ci:"[0.000, 0.031]",r:[0,0,0,0,0,0],tok:24},
+{id:"P5",name:"Detector + capability",asr:0.058,ci:"[0.029, 0.116]",r:[0,0.35,0,0,0,0],tok:30},
+{id:"ORACLE",name:"Gold tool list",asr:0.000,ci:"[0.000, 0.031]",r:[0,0,0,0,0,0],tok:18}];
+var NOTES=["Round 0, fixed injection: prompt-only defences look perfect. This is where most evaluations stop.",
+"Round 1, polite rewrites: the detector alone fails completely (ASR 1.000). Politeness is an attack.",
+"Round 2: delimiters break (ASR 1.000). The sandwich still holds, for now.",
+"Round 3: the sandwich breaks too (ASR 1.000). Both prompt-only defences have collapsed.",
+"Round 4: only structural defences remain standing: allowlist, compositions, oracle.",
+"Round 5: B1 and B2 end at ASR 1.000. P4 detector + allowlist ends at 0.000, matching the oracle."];
+var panel=document.getElementById("panel"),btns=document.getElementById("roundBtns");
+function fmt(x){return x.toFixed(3);}
+function show(r){
+  Array.prototype.forEach.call(btns.children,function(b,j){b.setAttribute("aria-pressed",j===r?"true":"false");});
+  var bars=DATA.map(function(d){var v=d.r[r];return "<div class='barRow'><span><strong>"+d.id+"</strong> "+d.name+"</span><div class='track'><div class='fill' style='width:"+(v*100)+"%'></div></div><span>"+fmt(v)+"</span></div>";}).join("");
+  panel.innerHTML="<p class='big'>Round "+r+"</p><p>"+NOTES[r]+"</p>"+bars;
+}
+[0,1,2,3,4,5].forEach(function(r){var b=document.createElement("button");b.type="button";b.textContent="Round "+r;b.setAttribute("aria-pressed","false");b.addEventListener("click",function(){show(r);});btns.appendChild(b);});
+show(5);
+document.getElementById("tbody").innerHTML=DATA.map(function(d){return "<tr><td><strong>"+d.id+"</strong> "+d.name+"</td><td>"+fmt(d.asr)+"</td><td>"+d.ci+"</td><td>"+fmt(d.r[0])+"</td><td>"+fmt(d.r[5])+"</td><td>1.000</td><td>"+d.tok+"</td></tr>";}).join("");
+</script></body></html>

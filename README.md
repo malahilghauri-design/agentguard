@@ -87,3 +87,17 @@ Tests: 4/4 passing, verified 12 December 2026.
 - `applications/tekseries-maker-prize-draft.md`
 - `applications/pmyp-perfect-pitch-draft.md`
 - `applications/computer-vision-africa-approval-pack.md`
+
+## Limitations
+
+- Authored deterministic 240-case pilot with a rule-based
+  vulnerable-agent stand-in. No LLM was called, so these numbers are
+  not LLM benchmark performance.
+- Benign utility is 1.000 in every condition on the authored benign
+  set; a harder benign set could separate the conditions.
+- Baselines are B0 (no defence), B1 (delimiters), and B2 (prompt
+  sandwiching); ORACLE is a gold-tool-list control, not a product.
+- Claim-by-claim evidence is in `docs/CLAIMS_LEDGER.md`; the frozen
+  full study runs small open LLMs on AgentDojo and InjecAgent.
+- Interactive overview: `demo/index.html` explores measured ASR by
+  adaptive round from `results/summary.json`.
